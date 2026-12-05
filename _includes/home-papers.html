@@ -1,5 +1,5 @@
 <section id="publications" aria-labelledby="selected-publications-">
-  <h2 id="selected-publications-">Selected projects &amp; publications</h2>
+  <h2 id="selected-publications-">Selected publications</h2>
   {% for paper in site.data.home_papers %}
     {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
     <article class="paper" id="{{ citation_id | escape }}">
