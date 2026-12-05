@@ -18,7 +18,7 @@ redirect_from:
     </div>
   </div>
   <div class="bio">
-    <p>My research spans <strong>wireless sensing, mobile computing, and physical AI</strong>. I use Wi-Fi and radar to measure breathing, heartbeats, and human movement without wearables in everyday settings. I’m also exploring how foundation models can learn from different physical sensors.</p>
+    <p>My research lies at the intersection of <strong>wireless sensing, mobile computing, and physical AI</strong>. I focus on developing robust and generalizable sensing systems for health monitoring, particularly in dynamic real-world environments. More recently, I have been exploring how foundation models can leverage heterogeneous physical sensors to better perceive, understand, and interact with the physical world.</p>
     <p>I’m advised by Prof. <a href="https://scholar.google.com.hk/citations?hl=en&amp;user=qn8CqEYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Daqing Zhang</a> (IEEE Fellow) and Prof. <a href="https://badiijouaber.wp.imtbs-tsp.eu/en/biography/">Badii Jouaber</a>. I received my B.S. from <a href="https://english.pku.edu.cn/">Peking University</a> in 2020 and my M.S. from <a href="https://www.ip-paris.fr/en">IP Paris</a> in 2023.</p>
   </div>
   <ul class="contacts" aria-label="Contact and academic profiles">
