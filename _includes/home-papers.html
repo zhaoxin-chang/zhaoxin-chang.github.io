@@ -1,0 +1,52 @@
+<section id="publications" aria-labelledby="selected-publications-">
+  <h2 id="selected-publications-">Selected projects &amp; publications</h2>
+  {% for paper in site.data.home_papers %}
+    {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
+    <article class="paper" id="{{ citation_id | escape }}">
+      <div class="paper-meta">
+        <span class="paper-year">{{ paper.year }}</span>
+        <span class="paper-badge">{{ paper.badge | split: " '" | first | replace: 'Arxiv', 'arXiv' | escape }}</span>
+      </div>
+      <div class="paper-body">
+        <h3 class="paper-title"><a href="{{ paper.link | escape }}">{{ paper.title }}</a></h3>
+        <p class="paper-authors">{{ paper.authors }}</p>
+        <p class="paper-venue">{{ paper.venue | escape }}</p>
+        {% if paper.award %}<p class="paper-award">{{ paper.award | escape }}</p>{% endif %}
+        {% if paper.accrate %}<p class="paper-acceptance">{{ paper.accrate | escape }}</p>{% endif %}
+        <div class="paper-tools">
+          <details class="paper-detail">
+            <summary>Abstract</summary>
+            <div class="detail-content">
+              {% if paper.img %}
+                <figure>
+                  <img src="{{ paper.img | relative_url | escape }}" loading="lazy"
+                       alt="Research overview for {{ paper.title | strip_html | escape }}">
+                </figure>
+              {% endif %}
+              <p>{{ paper.abstract | escape }}</p>
+            </div>
+          </details>
+          <details class="paper-detail">
+            <summary>BibTeX</summary>
+            <div class="detail-content">
+              <pre><code>{{ paper.bibtex | escape }}</code></pre>
+              <button type="button" class="copy-bib">Copy BibTeX</button>
+            </div>
+          </details>
+          {% if paper.hardware %}
+            <details class="paper-detail">
+              <summary>Hardware photo</summary>
+              <div class="detail-content">
+                <figure>
+                  <img src="{{ paper.hardware | relative_url | escape }}" loading="lazy" alt="{{ paper.hardware_alt | escape }}">
+                  <figcaption>{{ paper.hardware_caption | escape }}</figcaption>
+                </figure>
+              </div>
+            </details>
+          {% endif %}
+          {% if paper.video %}<a class="paper-video" href="{{ paper.video | escape }}">Video demo</a>{% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</section>
