@@ -101,9 +101,6 @@
   authors: "<strong>Zhaoxin Chang</strong>*, Shuguang Xiao*, Fusang Zhang, Xujun Ma, Badii Jouaber, Qingfeng Zhang, Daqing Zhang. (*Equal contribution)"
   venue: "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems"
   accrate: "(Acceptance rate: 48/257 = 18.7%)"
-  hardware: "/images/research/wirainbow-antenna.jpg"
-  hardware_alt: "Six copper resonators arranged in a line on the WiRainbow antenna board"
-  hardware_caption: "Fabricated frequency-scanning antenna, WiRainbow, Fig. 10(a)."
   img: "/files/wirainbow.png"
   img_width: "40%"
   abstract: >-
@@ -249,9 +246,6 @@
   authors: "<strong>Zhaoxin Chang</strong>, Fusang Zhang, Jie Xiong, Weiyan Chen, Daqing Zhang."
   venue: "Proceedings of the 30th Annual International Conference on Mobile Computing and Networking"
   accrate: "(Acceptance rate: 103/494 = 20.9%)"
-  hardware: "/images/research/msense-radar.png"
-  hardware_alt: "MSense radar with its data capture board and receiving and transmitting antennas labeled"
-  hardware_caption: "Radar hardware used in MSense, Fig. 11."
   img: "/files/MSense.png"
   img_width: "60%"
   abstract: >-

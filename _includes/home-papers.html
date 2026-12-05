@@ -33,17 +33,6 @@
               <button type="button" class="copy-bib">Copy BibTeX</button>
             </div>
           </details>
-          {% if paper.hardware %}
-            <details class="paper-detail">
-              <summary>Hardware photo</summary>
-              <div class="detail-content">
-                <figure>
-                  <img src="{{ paper.hardware | relative_url | escape }}" loading="lazy" alt="{{ paper.hardware_alt | escape }}">
-                  <figcaption>{{ paper.hardware_caption | escape }}</figcaption>
-                </figure>
-              </div>
-            </details>
-          {% endif %}
           {% if paper.video %}<a class="paper-video" href="{{ paper.video | escape }}">Video demo</a>{% endif %}
         </div>
       </div>
