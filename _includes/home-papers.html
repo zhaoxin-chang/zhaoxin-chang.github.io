@@ -1,72 +1,41 @@
 <section id="publications" aria-labelledby="selected-publications-">
   <h2 id="selected-publications-">Selected publications</h2>
-  <div class="publication-browser" hidden>
-    <div class="research-overview">
-      <p class="area-prompt">Browse by research area</p>
-      <div class="research-areas" role="group" aria-label="Research areas">
-        {% for area in site.data.home_research_areas %}
-          {% assign papers_in_area = site.data.home_papers | where: 'area', area.id %}
-          <button type="button" class="research-option" data-area="{{ area.id | escape }}" aria-controls="publication-results">
-            <span class="research-name">{{ area.name | escape }}</span>
-            <span class="research-total">{{ papers_in_area.size }} {% if papers_in_area.size == 1 %}paper{% else %}papers{% endif %}</span>
-            <span class="research-description">{{ area.description | escape }}</span>
-          </button>
-        {% endfor %}
+  {% for paper in site.data.home_papers %}
+    {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
+    <article class="paper" id="{{ citation_id | escape }}">
+      <div class="paper-meta">
+        <span class="paper-year">{{ paper.year }}</span>
+        <span class="paper-badge">{{ paper.badge | split: " '" | first | replace: 'Arxiv', 'arXiv' | escape }}</span>
       </div>
-      <button type="button" class="all-papers" data-area="all" aria-controls="publication-results">View all {{ site.data.home_papers.size }} publications <span aria-hidden="true">→</span></button>
-    </div>
-    <div class="research-toolbar" hidden>
-      <button type="button" class="overview-back"><span aria-hidden="true">←</span> Research overview</button>
-      <div class="research-filter">
-        <label for="research-area">Research area</label>
-        <select id="research-area" aria-controls="publication-results">
-          <option value="all">All publications</option>
-          {% for area in site.data.home_research_areas %}
-            <option value="{{ area.id | escape }}">{{ area.name | escape }}</option>
-          {% endfor %}
-        </select>
-        <span id="publication-count" role="status" aria-atomic="true"></span>
+      <div class="paper-body">
+        <h3 class="paper-title"><a href="{{ paper.link | escape }}">{{ paper.title }}</a></h3>
+        <p class="paper-authors">{{ paper.authors }}</p>
+        <p class="paper-venue">{{ paper.venue | escape }}</p>
+        {% if paper.award %}<p class="paper-award">{{ paper.award | escape }}</p>{% endif %}
+        {% if paper.accrate %}<p class="paper-acceptance">{{ paper.accrate | escape }}</p>{% endif %}
+        <div class="paper-tools">
+          <details class="paper-detail">
+            <summary>Abstract</summary>
+            <div class="detail-content">
+              {% if paper.img %}
+                <figure>
+                  <img src="{{ paper.img | relative_url | escape }}" loading="lazy"
+                       alt="Research overview for {{ paper.title | strip_html | escape }}">
+                </figure>
+              {% endif %}
+              <p>{{ paper.abstract | escape }}</p>
+            </div>
+          </details>
+          <details class="paper-detail">
+            <summary>BibTeX</summary>
+            <div class="detail-content">
+              <pre><code>{{ paper.bibtex | escape }}</code></pre>
+              <button type="button" class="copy-bib">Copy BibTeX</button>
+            </div>
+          </details>
+          {% if paper.video %}<a class="paper-video" href="{{ paper.video | escape }}">Video demo</a>{% endif %}
+        </div>
       </div>
-    </div>
-  </div>
-  <div id="publication-results">
-    {% for paper in site.data.home_papers %}
-      {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
-      <article class="paper" id="{{ citation_id | escape }}" data-area="{{ paper.area | escape }}">
-        <div class="paper-meta">
-          <span class="paper-year">{{ paper.year }}</span>
-          <span class="paper-badge">{{ paper.badge | split: " '" | first | replace: 'Arxiv', 'arXiv' | escape }}</span>
-        </div>
-        <div class="paper-body">
-          <h3 class="paper-title"><a href="{{ paper.link | escape }}">{{ paper.title }}</a></h3>
-          <p class="paper-authors">{{ paper.authors }}</p>
-          <p class="paper-venue">{{ paper.venue | escape }}</p>
-          {% if paper.award %}<p class="paper-award">{{ paper.award | escape }}</p>{% endif %}
-          {% if paper.accrate %}<p class="paper-acceptance">{{ paper.accrate | escape }}</p>{% endif %}
-          <div class="paper-tools">
-            <details class="paper-detail">
-              <summary>Abstract</summary>
-              <div class="detail-content">
-                {% if paper.img %}
-                  <figure>
-                    <img src="{{ paper.img | relative_url | escape }}" loading="lazy"
-                         alt="Research overview for {{ paper.title | strip_html | escape }}">
-                  </figure>
-                {% endif %}
-                <p>{{ paper.abstract | escape }}</p>
-              </div>
-            </details>
-            <details class="paper-detail">
-              <summary>BibTeX</summary>
-              <div class="detail-content">
-                <pre><code>{{ paper.bibtex | escape }}</code></pre>
-                <button type="button" class="copy-bib">Copy BibTeX</button>
-              </div>
-            </details>
-            {% if paper.video %}<a class="paper-video" href="{{ paper.video | escape }}">Video demo</a>{% endif %}
-          </div>
-        </div>
-      </article>
-    {% endfor %}
-  </div>
+    </article>
+  {% endfor %}
 </section>

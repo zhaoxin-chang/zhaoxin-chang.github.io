@@ -1,5 +1,4 @@
 - year: 2026
-  area: health
   badge: "IMWUT/UbiComp '26"
   badge_class: "bg-ubicomp"
   title: "DailyBeat: Reliable Cardiac Sensing Under Self-Induced Dynamic Interference Using mmWave Radar."
@@ -36,7 +35,6 @@
   video: "https://www.youtube.com/watch?v=XUPFPw_T62M"
 
 - year: 2026
-  area: spatial
   badge: "Arxiv"
   badge_class: "bg-other"
   title: "mmTherm: Absolute 3D Human Pose Estimation from Low-Resolution Thermal Images and mmWave Radar."
@@ -66,7 +64,6 @@
     }
 
 - year: 2026
-  area: spatial
   badge: "ACM TOSN"
   badge_class: "bg-tmc"
   title: "PnPSelect: Plug-and-Play IoT Device Selection Using Ultra-Wideband Signals."
@@ -97,7 +94,6 @@
     }
 
 - year: 2026
-  area: rf
   badge: "SenSys '26"
   badge_class: "bg-sensys"
   title: "WiRainbow: Single-Antenna Direction-Aware Wi-Fi Sensing via Dispersion Effect."
@@ -131,7 +127,6 @@
     }
 
 - year: 2025
-  area: health
   badge: "IEEE TMC"
   badge_class: "bg-tmc"
   title: "WiCG: In-Body Cardiac Motion Sensing Based on a Mix-Medium Wi-Fi Fresnel Zone Model."
@@ -167,7 +162,6 @@
     }
 
 - year: 2025
-  area: mobile
   badge: "IEEE TMC"
   badge_class: "bg-tmc"
   title: "mmRotation: Unlocking Versatility of a Single mmWave Radar via Azimuth Panning and Elevation Tilting."
@@ -206,7 +200,6 @@
     }
 
 - year: 2025
-  area: health
   badge: "IMWUT/UbiComp '25"
   badge_class: "bg-ubicomp"
   title: "MmECare: Enabling Fine-grained Vital Sign Monitoring for Emergency Care with Handheld MmWave Radars."
@@ -246,7 +239,6 @@
     }
 
 - year: 2024
-  area: mobile
   badge: "MobiCom '24"
   badge_class: "bg-mobicom"
   title: "MSense: Boosting Wireless Sensing Capability Under Motion Interference."
@@ -282,7 +274,6 @@
   video: "https://youtu.be/RlY9qDBtH4o"
 
 - year: 2023
-  area: rf
   badge: "MobiCom '23"
   badge_class: "bg-mobicom"
   title: "Quantum Wireless Sensing: Principle, Design and Implementation."
@@ -315,7 +306,6 @@
     }
 
 - year: 2023
-  area: spatial
   badge: "IMWUT/UbiComp '23"
   badge_class: "bg-ubicomp"
   title: "Environment-aware Multi-person Tracking in Indoor Environments with MmWave Radars."
@@ -353,7 +343,6 @@
     }
 
 - year: 2023
-  area: mobile
   badge: "IMWUT/UbiComp '23"
   badge_class: "bg-ubicomp"
   title: "Embracing Consumer-level UWB-equipped Devices for Fine-grained Wireless Sensing."
@@ -391,7 +380,6 @@
   video: "https://www.youtube.com/watch?v=TAkILSRn-lU"
 
 - year: 2022
-  area: mobile
   badge: "MobiCom '22"
   badge_class: "bg-mobicom"
   title: "Mobi<sup>2</sup>Sense: Empowering Wireless Sensing with Mobility."
@@ -426,7 +414,6 @@
   video: "https://www.youtube.com/watch?v=ATOmMkGwIUw"
 
 - year: 2022
-  area: spatial
   badge: "MobiCom '22"
   badge_class: "bg-mobicom"
   title: "Experience: Pushing Indoor Localization from Laboratory to the Wild."
@@ -457,7 +444,6 @@
     }
 
 - year: 2022
-  area: rf
   badge: "IMWUT/UbiComp '22"
   badge_class: "bg-ubicomp"
   title: "Sensor-free Soil Moisture Sensing Using LoRa Signals."
@@ -499,7 +485,6 @@
     }
 
 - year: 2021
-  area: health
   badge: "IMWUT/UbiComp '21"
   badge_class: "bg-ubicomp"
   title: "Unlocking the Beamforming Potential of LoRa for Long-range Multi-target Respiration Sensing."
@@ -541,7 +526,6 @@
   video: "https://www.youtube.com/watch?v=_4RkDr3ZOyg"
 
 - year: 2020
-  area: rf
   badge: "IMWUT/UbiComp '20"
   badge_class: "bg-ubicomp"
   title: "Exploring LoRa for Long-range Through-wall Sensing."
