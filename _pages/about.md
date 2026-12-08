@@ -45,7 +45,7 @@ redirect_from:
   </details>
 </section>
 <section id="awards" aria-labelledby="awards-and-honors-">
-  <h2 id="awards-and-honors-">Awards and honors</h2>
+  <h2 id="awards-and-honors-">Awards, honors, and grants</h2>
   <ul class="record-list">
     <li class="record-row">
       <span class="record-date">2026</span>
