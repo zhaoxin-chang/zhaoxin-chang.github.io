@@ -1,11 +1,12 @@
 :root {
   color-scheme: light;
-  --background: #f4f3ef;
+  --background: #e8dfd1;
   --text: #252d34;
-  --secondary: #54616c;
-  --link: #23648b;
-  --rule: #d9dad4;
-  --tint: #eaeae4;
+  --secondary: #505d68;
+  --link: #206087;
+  --rule: #cfc3b2;
+  --tint: #dfd5c6;
+  background-color: var(--background);
 }
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--text); background: var(--background); font: 1.03rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
