@@ -13,7 +13,7 @@ redirect_from:
     <img class="portrait" src="{{ '/images/Tromso.jpeg' | relative_url }}" alt="Zhaoxin Chang" width="136" height="152">
     <div class="identity-text">
       <h1 id="bio-">{{ site.author.name | escape }}</h1>
-      <p class="role">PhD thesis defended · December 2026</p>
+      <p class="role">PhD in Computer Science</p>
       <p class="affiliation"><a href="https://www.telecom-sudparis.eu/">Télécom SudParis</a> · <a href="https://www.ip-paris.fr/en">Institut Polytechnique de Paris</a></p>
     </div>
     <ul class="contacts" aria-label="Contact and academic profiles">
