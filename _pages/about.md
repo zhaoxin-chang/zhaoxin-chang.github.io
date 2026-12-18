@@ -45,7 +45,6 @@ redirect_from:
     <li><time datetime="2026-03">Mar 2026</time><p>Invited to review for ACM IMWUT, IEEE TMC, IEEE SPL, ACM TOSN, and ACM TIOT.</p></li>
   </ul>
 </section>
-{% include home-themes.html %}
 <section id="awards" aria-labelledby="awards-and-honors-">
   <h2 id="awards-and-honors-">Awards, honors, and grants</h2>
   <ul class="record-list">

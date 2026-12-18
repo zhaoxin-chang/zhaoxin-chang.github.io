@@ -19,3 +19,13 @@ publicationList.addEventListener("click", async event => {
   }
   window.setTimeout(() => { button.textContent = "Copy BibTeX"; }, 3000);
 });
+
+const fullList = document.querySelector("#full-list");
+const revealPaper = () => {
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (!target || !fullList.contains(target) || target === fullList) return;
+  fullList.open = true;
+  target.scrollIntoView();
+};
+window.addEventListener("hashchange", revealPaper);
+revealPaper();

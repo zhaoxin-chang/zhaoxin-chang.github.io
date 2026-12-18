@@ -124,6 +124,9 @@ h2::after { content: ""; height: 1px; min-width: 16px; flex: 1; background: var(
 .theme-signal { margin-left: 6px; padding: 0 6px; border: 1px solid #aebfbc; border-radius: 3px; font-size: 11.5px; color: var(--link); white-space: nowrap; }
 .theme-award { margin-left: 6px; font-weight: 600; color: #c51c22; }
 .theme-more { margin-top: 6px; padding-left: 13px; font-size: 13px; font-style: italic; color: var(--secondary); }
+.full-list { margin-top: 14px; border-top: 1px solid var(--rule); }
+.full-list > summary { padding: 14px 0 4px; font: 500 14px/1.4 var(--sans); }
+.full-list[open] > summary { margin-bottom: 8px; }
 .paper { display: grid; grid-template-columns: 102px minmax(0, 1fr); column-gap: 22px; padding: 12px 0 20px; }
 .paper + .paper { border-top: 1px solid var(--rule); padding-top: 20px; }
 .paper:last-child { padding-bottom: 0; }
