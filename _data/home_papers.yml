@@ -348,7 +348,7 @@
   badge_class: "bg-other"
   title: "Demonstration of Multitarget Wireless Sensing Using High-Scanning-Rate Coupled-Patch Antenna."
   link: "https://doi.org/10.1109/LAWP.2024.3430840"
-  authors: "Shuguang Xiao, <strong>Zhaoxin Chang</strong>, Jiachen Du, Ge Zhang, Amir K. Rashid, Yi Huang, Chaijie Duan, Daqing Zhang, Qingfeng Zhang."
+  authors: "Shuguang Xiao*, <strong>Zhaoxin Chang</strong>*, Jiachen Du, Ge Zhang, Amir K. Rashid, Yi Huang, Chaijie Duan, Daqing Zhang, Qingfeng Zhang. (*Equal contribution)"
   venue: "IEEE Antennas and Wireless Propagation Letters, Vol. 23, No. 11, 2024"
   abstract: >-
     This letter proposes a frequency-diverse multitarget wireless sensing system for integrated sensing
