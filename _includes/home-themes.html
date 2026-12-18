@@ -4,30 +4,23 @@
       <details>
         <summary>
           <span class="theme-number">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
-          <span class="theme-title">{{ theme.title | escape }}</span>
+          <span class="theme-head">
+            <span class="theme-title">{{ theme.title | escape }}</span>
+            <span class="theme-summary">{{ theme.summary | escape }}</span>
+          </span>
           <span class="theme-count">{{ theme.papers.size }} {% if theme.papers.size == 1 %}paper{% else %}papers{% endif %}</span>
         </summary>
-        <div class="theme-body">
-          <p class="theme-summary">{{ theme.summary | escape }}</p>
-          <ul class="theme-papers">
-          {% for item in theme.papers %}
-            {% for paper in site.data.home_papers %}
-              {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
-              {% if citation_id == item.id %}
-                {% assign title = paper.title | remove: '.' %}
-                {% assign name = title | split: ':' | first %}
-                {% assign rest = title | remove_first: name | remove_first: ':' | strip %}
-                <li>
-                  <a href="#{{ citation_id | escape }}">{% if rest != '' %}<strong>{{ name }}</strong>: {{ rest }}{% else %}{{ title }}{% endif %}</a>
-                  <span class="theme-venue">{{ paper.badge | split: " '" | first | replace: 'Arxiv', 'arXiv' | escape }} {{ paper.year }}</span>
-                  {% if item.signal %}<span class="theme-signal">{{ item.signal | escape }}</span>{% endif %}
-                  {% if paper.award %}<span class="theme-award">{{ paper.award | escape }}</span>{% endif %}
-                </li>
-              {% endif %}
-            {% endfor %}
+        <div class="theme-papers">
+        {% for item in theme.papers %}
+          {% for paper in site.data.home_papers %}
+            {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
+            {% if citation_id == item.id %}
+              {% assign card = paper %}{% assign card_anchor = false %}{% assign card_signal = item.signal %}
+              {% include paper-card.html %}
+            {% endif %}
           {% endfor %}
-          </ul>
-          {% if theme.more %}<p class="theme-more">{{ theme.more | escape }}</p>{% endif %}
+        {% endfor %}
+        {% if theme.more %}<p class="theme-more">{{ theme.more | escape }}</p>{% endif %}
         </div>
       </details>
     </li>

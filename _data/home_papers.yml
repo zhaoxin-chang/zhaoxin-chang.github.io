@@ -126,6 +126,76 @@
       year={2026}
     }
 
+- year: 2026
+  badge: "IMWUT/UbiComp '26"
+  badge_class: "bg-ubicomp"
+  title: "mmUbiSense: Unleashing Ubiquitous mmWave Sensing via Vibration-Resilient Integration with Everyday Appliances."
+  link: "https://doi.org/10.1145/3832030"
+  authors: "Duo Zhang, Xusheng Zhang, Zhehui Yin, Hongliu Yang, Wenwei Li, <strong>Zhaoxin Chang</strong>, Taiting Lu, Yuan Ni, Xiaohang Wang, Daqing Zhang."
+  venue: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, Vol. 10, No. 3"
+  abstract: >-
+    Millimeter-wave (mmWave) radar has been widely studied for ubiquitous human sensing, but its deployment
+    in homes remains limited by the need for additional power, connectivity, and dedicated hardware. A
+    formative user study with 236 participants suggests that integrating sensing capabilities into existing
+    home appliances may offer a more acceptable deployment model: although many participants were reluctant
+    to install standalone sensors, 92% expressed willingness to use appliance-integrated sensing services.
+    Motivated by this finding, we present mmUbiSense, a system that integrates low-cost commercial radar
+    chips into everyday appliances. This integration, however, exposes the radar to mechanical vibrations
+    generated during appliance operation, which can substantially distort both micro-motion signals and
+    macro-motion point clouds. Existing compensation methods typically rely on high-end radar hardware and
+    are therefore difficult to apply under the cost constraints of appliance integration. mmUbiSense
+    addresses the two sensing regimes separately through a physics-guided framework. For micro-motion
+    sensing, we develop a spectral-matching estimator that models the interaction between appliance
+    vibration and physiological motion in the complex radar signal, allowing respiration and heart rates
+    to be recovered without relying on fine spatial resolution. For macro-motion sensing, we introduce a
+    spatio-temporal clustering method that distinguishes vibration-induced ghost points from human motion
+    by comparing Doppler responses with actual spatial displacement. We evaluate mmUbiSense on air
+    conditioners, washing machines, and range hoods across vital sign monitoring, pose estimation, fall
+    detection, and gesture recognition tasks. The results show consistent improvements over the
+    corresponding baselines in the evaluated settings, supporting the feasibility of integrating reliable
+    mmWave sensing into everyday household appliances using low-cost hardware.
+  bibtex: |-
+    @article{zhang2026mmubisense,
+      title={mmUbiSense: Unleashing Ubiquitous mmWave Sensing via Vibration-Resilient Integration with Everyday Appliances},
+      author={Zhang, Duo and Zhang, Xusheng and Yin, Zhehui and Yang, Hongliu and Li, Wenwei and Chang, Zhaoxin and Lu, Taiting and Ni, Yuan and Wang, Xiaohang and Zhang, Daqing},
+      journal={Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies},
+      volume={10},
+      number={3},
+      pages={1--32},
+      year={2026},
+      publisher={ACM, New York, NY, USA}
+    }
+
+- year: 2026
+  badge: "MobiCom '26"
+  badge_class: "bg-mobicom"
+  title: "PathClean: Breaking the Multipath Barrier for High-Fidelity mmWave Human Point Clouds."
+  link: "https://doi.org/10.1145/3795866.3844476"
+  authors: "Duo Zhang, Zhehui Yin, Xusheng Zhang, Hongliu Yang, Junzhe Wang, <strong>Zhaoxin Chang</strong>, Fusang Zhang, Daqing Zhang."
+  venue: "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking"
+  abstract: >-
+    High-fidelity mmWave human point clouds are pivotal for applications like fall detection, people
+    counting, and multi-person pose estimation. However, commercial radars are often hindered by multipath
+    interference in cluttered indoor environments, which introduces ghost targets and distorts human
+    structures. Prior attempts at mitigation either rely on temporal continuity, environmental priors, or
+    data-hungry learning models, all of which suffer from latency, fragility, or high overhead. We present
+    PathClean, the first system to eliminate multipath interference directly during point cloud generation
+    instead of post-processing. PathClean leverages the inherent Angle of Arrival (AoA)-Angle of Departure
+    (AoD) consistency of direct paths to instantly suppress multipath, while addressing the challenges of
+    dense matching ambiguity, hardware imperfections, and real-time constraints. Implemented on commodity
+    radars, PathClean removes 98.9% of multipath points, while retaining 97.6% of true human points.
+    Extensive experiments across seven environments and three case studies (fall detection, people
+    counting, and multi-person pose estimation) demonstrate that PathClean is robust, scalable, and
+    practical for real-world deployment.
+  bibtex: |-
+    @inproceedings{zhang2026pathclean,
+      title={PathClean: Breaking the Multipath Barrier for High-Fidelity mmWave Human Point Clouds},
+      author={Zhang, Duo and Yin, Zhehui and Zhang, Xusheng and Yang, Hongliu and Wang, Junzhe and Chang, Zhaoxin and Zhang, Fusang and Zhang, Daqing},
+      booktitle={Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking},
+      pages={1139--1155},
+      year={2026}
+    }
+
 - year: 2025
   badge: "IEEE TMC"
   badge_class: "bg-tmc"
@@ -272,6 +342,34 @@
       year={2024}
     }
   video: "https://youtu.be/RlY9qDBtH4o"
+
+- year: 2024
+  badge: "IEEE AWPL"
+  badge_class: "bg-other"
+  title: "Demonstration of Multitarget Wireless Sensing Using High-Scanning-Rate Coupled-Patch Antenna."
+  link: "https://doi.org/10.1109/LAWP.2024.3430840"
+  authors: "Shuguang Xiao, <strong>Zhaoxin Chang</strong>, Jiachen Du, Ge Zhang, Amir K. Rashid, Yi Huang, Chaijie Duan, Daqing Zhang, Qingfeng Zhang."
+  venue: "IEEE Antennas and Wireless Propagation Letters, Vol. 23, No. 11, 2024"
+  abstract: >-
+    This letter proposes a frequency-diverse multitarget wireless sensing system for integrated sensing
+    and communication (ISAC) applications. A coupled-patch antenna (CPA) with frequency-dependent beam
+    scanning capability is employed as the key component for multitarget localization and respiration
+    detection. Owing to the high scanning rate of 25.8° per 1% bandwidth, the designed CPA is able to
+    continuously scan an angle range of 93° across broadside as frequency varies from 3.26 GHz to
+    3.38 GHz, which well fits the ISAC application in sub-6 GHz frequency. Four examples are given to
+    demonstrate the benefit of high-scanning-rate CPA for multitarget localization, respiration detection,
+    and surrounding interference mitigation.
+  bibtex: |-
+    @article{xiao2024demonstration,
+      title={Demonstration of Multitarget Wireless Sensing Using High-Scanning-Rate Coupled-Patch Antenna},
+      author={Xiao, Shuguang and Chang, Zhaoxin and Du, Jiachen and Zhang, Ge and Rashid, Amir K. and Huang, Yi and Duan, Chaijie and Zhang, Daqing and Zhang, Qingfeng},
+      journal={IEEE Antennas and Wireless Propagation Letters},
+      volume={23},
+      number={11},
+      pages={3406--3410},
+      year={2024},
+      publisher={IEEE}
+    }
 
 - year: 2023
   badge: "MobiCom '23"

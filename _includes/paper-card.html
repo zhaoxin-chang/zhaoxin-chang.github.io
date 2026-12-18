@@ -1,0 +1,37 @@
+{% assign citation_id = card.bibtex | split: ',' | first | split: '{' | last | strip %}
+<article class="paper"{% if card_anchor %} id="{{ citation_id | escape }}"{% endif %}>
+  <div class="paper-meta">
+    <span class="paper-year">{{ card.year }}</span>
+    <span class="paper-badge">{{ card.badge | split: " '" | first | replace: 'Arxiv', 'arXiv' | escape }}</span>
+    {% if card_signal %}<span class="paper-signal">{{ card_signal | escape }}</span>{% endif %}
+  </div>
+  <div class="paper-body">
+    <h3 class="paper-title"><a href="{{ card.link | escape }}">{{ card.title }}</a></h3>
+    <p class="paper-authors">{{ card.authors }}</p>
+    <p class="paper-venue">{{ card.venue | escape }}</p>
+    {% if card.award %}<p class="paper-award">{{ card.award | escape }}</p>{% endif %}
+    {% if card.accrate %}<p class="paper-acceptance">{{ card.accrate | escape }}</p>{% endif %}
+    <div class="paper-tools">
+      <details class="paper-detail">
+        <summary>Abstract</summary>
+        <div class="detail-content">
+          {% if card.img %}
+            <figure>
+              <img src="{{ card.img | relative_url | escape }}" loading="lazy"
+                   alt="Research overview for {{ card.title | strip_html | escape }}">
+            </figure>
+          {% endif %}
+          <p>{{ card.abstract | escape }}</p>
+        </div>
+      </details>
+      <details class="paper-detail">
+        <summary>BibTeX</summary>
+        <div class="detail-content">
+          <pre><code>{{ card.bibtex | escape }}</code></pre>
+          <button type="button" class="copy-bib">Copy BibTeX</button>
+        </div>
+      </details>
+      {% if card.video %}<a class="paper-video" href="{{ card.video | escape }}">Video demo</a>{% endif %}
+    </div>
+  </div>
+</article>
