@@ -3,8 +3,7 @@
 
 - title: "Contactless health monitoring"
   summary: >-
-    I monitor respiration and cardiac activity without wearables, from multi-target respiration with LoRa
-    and in-body cardiac motion with Wi-Fi to beat-level cardiac sensing with mmWave radar in offices and emergency care.
+    Monitoring vital signs without contact or wearables, currently mainly with mmWave radar, progressing from respiration to heart rate and further to fine-grained, beat-level cardiac sensing.
   papers:
     - { id: chang2026dailybeat }
     - { id: wang2025wicg }
@@ -14,17 +13,14 @@
 
 - title: "Physical AI"
   summary: >-
-    I am now combining heterogeneous physical sensors with learning so that machines can perceive people
-    and their surroundings, starting with 3D human pose estimation from thermal images and mmWave radar.
+    Combining heterogeneous physical sensors with learning so that machines can perceive people and their surroundings.
   papers:
     - { id: chang2026mmtherm }
   more: "More papers coming soon."
 
 - title: "Robust sensing in the real world"
   summary: >-
-    Sensing systems that work in the lab often fail in real deployments: people and devices move,
-    appliances vibrate, multipath creates ghost targets, and several people share the space. I make
-    wireless sensing robust to these conditions, from signal models to radar and antenna hardware.
+    Making wireless sensing reliable outside the lab, under device motion, body motion, and motion in the environment.
   papers:
     - { id: chang2026dailybeat }
     - { id: chang2026wirainbow }
@@ -39,9 +35,7 @@
 
 - title: "Turning everyday wireless signals into sensors"
   summary: >-
-    Wireless signals already surround us. I turn commodity LoRa, Wi-Fi, and UWB into sensors:
-    long-range and through-wall sensing with LoRa, direction-aware and in-body sensing with Wi-Fi,
-    fine-grained sensing on consumer UWB devices, and indoor localization beyond the lab.
+    Sensing with wireless signals that already surround us: Wi-Fi, LoRa, and UWB.
   papers:
     - { id: chang2026pnpselect, signal: UWB }
     - { id: chang2026wirainbow, signal: Wi-Fi }
