@@ -37,12 +37,11 @@
   summary: >-
     Sensing with wireless signals that already surround us: Wi-Fi, LoRa, and UWB.
   papers:
-    - { id: chang2026pnpselect, signal: UWB }
     - { id: chang2026wirainbow, signal: Wi-Fi }
     - { id: wang2025wicg, signal: Wi-Fi }
-    - { id: zhang2023quantum }
-    - { id: zhang2023embracing, signal: UWB }
-    - { id: ni2022experience }
+    - { id: ni2022experience, signal: Wi-Fi }
     - { id: chang2022sensor, signal: LoRa }
     - { id: zhang2021unlocking, signal: LoRa }
     - { id: zhang2020exploring, signal: LoRa }
+    - { id: chang2026pnpselect, signal: UWB }
+    - { id: zhang2023embracing, signal: UWB }
