@@ -21,10 +21,20 @@ publicationList.addEventListener("click", async event => {
 });
 
 const fullList = document.querySelector("#full-list");
+const themeList = document.querySelector("#themes");
+const viewToggle = document.querySelector(".view-toggle");
+const fullListLabel = viewToggle.textContent;
+const showFullList = show => {
+  fullList.hidden = !show;
+  themeList.hidden = show;
+  viewToggle.setAttribute("aria-expanded", String(show));
+  viewToggle.textContent = show ? "By theme" : fullListLabel;
+};
+viewToggle.addEventListener("click", () => showFullList(fullList.hidden));
 const revealPaper = () => {
   const target = location.hash && document.getElementById(location.hash.slice(1));
-  if (!target || !fullList.contains(target) || target === fullList) return;
-  fullList.open = true;
+  if (!target || !fullList.contains(target)) return;
+  showFullList(true);
   target.scrollIntoView();
 };
 window.addEventListener("hashchange", revealPaper);

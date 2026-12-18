@@ -1,8 +1,10 @@
 <section id="publications" aria-labelledby="selected-publications-">
-  <h2 id="selected-publications-">Publications</h2>
+  <div class="section-head">
+    <h2 id="selected-publications-">Publications</h2>
+    <button type="button" class="view-toggle" aria-controls="full-list" aria-expanded="false">Full list ({{ site.data.home_papers.size }})</button>
+  </div>
   {% include home-themes.html %}
-  <details class="full-list" id="full-list">
-    <summary>Full publication list ({{ site.data.home_papers.size }} papers, by year)</summary>
+  <div class="full-list" id="full-list" hidden>
   {% for paper in site.data.home_papers %}
     {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
     <article class="paper" id="{{ citation_id | escape }}">
@@ -41,5 +43,5 @@
       </div>
     </article>
   {% endfor %}
-  </details>
+  </div>
 </section>
