@@ -22,7 +22,7 @@
   more: "More papers coming soon."
 
 - title: "Robust sensing in the real world"
-  icon: '<circle cx="13" cy="4" r="1"/><path d="M7 21l3 -4"/><path d="M16 21l-2 -4l-3 -3l1 -6"/><path d="M6 12l2 -3l4 -1l3 3l3 1"/>'
+  icon: '<g transform="translate(3 0)"><circle cx="13" cy="4" r="1"/><path d="M7 21l3 -4"/><path d="M16 21l-2 -4l-3 -3l1 -6"/><path d="M6 12l2 -3l4 -1l3 3l3 1"/></g><path d="M3 8h3"/><path d="M1 13h4"/><path d="M3 18h3"/>'
   summary: >-
     Making wireless sensing reliable outside the lab, under device motion, body motion, and motion in the environment.
   papers:
