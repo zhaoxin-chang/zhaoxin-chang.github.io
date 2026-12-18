@@ -59,9 +59,7 @@ nav a:hover, nav a:focus-visible { color: var(--link); }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 25%;
-  transform: scale(1.55);
-  transform-origin: 75% 23%;
+  object-position: center 30%;
 }
 .identity-text { grid-column: 1; grid-row: 1; align-self: end; }
 h1 {
@@ -110,6 +108,22 @@ h2::after { content: ""; height: 1px; min-width: 16px; flex: 1; background: var(
 }
 .record-date, time { color: var(--secondary); font-variant-numeric: tabular-nums; font-size: 12.5px; padding-top: 2px; }
 #service .record-row, #teaching .record-row { grid-template-columns: 115px minmax(0, 1fr); }
+.theme-list { list-style: none; }
+.theme { display: grid; grid-template-columns: 102px minmax(0, 1fr); column-gap: 22px; padding: 12px 0 20px; }
+.theme + .theme { border-top: 1px solid var(--rule); padding-top: 20px; }
+.theme-number { font: 400 28px/1.1 var(--display); color: var(--link); font-variant-numeric: tabular-nums; }
+.theme-title { font: 600 18px/1.34 var(--serif); color: var(--headline); text-wrap: pretty; }
+.theme-summary { font-size: 14px; margin-top: 5px; text-wrap: pretty; }
+.theme-papers { margin-top: 9px; font-size: 13px; line-height: 1.5; }
+.theme-papers li { padding: 3px 0 3px 13px; position: relative; }
+.theme-papers li::before { content: ""; position: absolute; left: 0; top: .72em; width: 4px; height: 4px; border-radius: 50%; background: var(--rule); }
+.theme-papers a { color: var(--text); }
+.theme-papers a:hover { color: var(--link); }
+.theme-papers strong { color: var(--headline); }
+.theme-venue { color: var(--secondary); margin-left: 6px; white-space: nowrap; }
+.theme-signal { margin-left: 6px; padding: 0 6px; border: 1px solid #aebfbc; border-radius: 3px; font-size: 11.5px; color: var(--link); white-space: nowrap; }
+.theme-award { margin-left: 6px; font-weight: 600; color: #c51c22; }
+.theme-more { margin-top: 6px; padding-left: 13px; font-size: 13px; font-style: italic; color: var(--secondary); }
 .paper { display: grid; grid-template-columns: 102px minmax(0, 1fr); column-gap: 22px; padding: 12px 0 20px; }
 .paper + .paper { border-top: 1px solid var(--rule); padding-top: 20px; }
 .paper:last-child { padding-bottom: 0; }
@@ -165,7 +179,9 @@ footer a { margin-left: auto; }
   .bio { font-size: 16px; line-height: 1.55; }
   h2 { font-size: 24px; }
   .paper-title { font-size: 17px; }
-  .paper { display: block; }
+  .paper, .theme { display: block; }
+  .theme-number { display: block; font-size: 22px; margin-bottom: 3px; }
+  .theme-title { font-size: 17px; }
   .paper-meta { flex-direction: row; gap: 9px; margin-bottom: 5px; align-items: baseline; }
   .record-row, .news-list li { grid-template-columns: 65px minmax(0, 1fr); gap: 9px; }
   #service .record-row, #teaching .record-row { grid-template-columns: 80px minmax(0, 1fr); }

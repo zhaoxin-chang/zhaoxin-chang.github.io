@@ -11,7 +11,10 @@ redirect_from:
 <section id="profile" aria-labelledby="bio-">
   <div class="identity" id="about">
     <div class="portrait-frame">
-      <img class="portrait" src="{{ '/images/Tromso.jpeg' | relative_url }}" alt="Zhaoxin Chang" width="2392" height="3207">
+      <picture>
+        <source srcset="{{ '/images/portrait.webp' | relative_url }}" type="image/webp">
+        <img class="portrait" src="{{ '/images/portrait.jpg' | relative_url }}" alt="Zhaoxin Chang" width="480" height="480">
+      </picture>
     </div>
     <div class="identity-text">
       <h1 id="bio-">{{ site.author.name | escape }}</h1>
@@ -42,6 +45,7 @@ redirect_from:
     <li><time datetime="2026-03">Mar 2026</time><p>Invited to review for ACM IMWUT, IEEE TMC, IEEE SPL, ACM TOSN, and ACM TIOT.</p></li>
   </ul>
 </section>
+{% include home-themes.html %}
 <section id="awards" aria-labelledby="awards-and-honors-">
   <h2 id="awards-and-honors-">Awards, honors, and grants</h2>
   <ul class="record-list">

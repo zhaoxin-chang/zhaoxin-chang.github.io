@@ -1,0 +1,48 @@
+# Research themes shown above the publication list.
+# Each paper id is the BibTeX key of an entry in home_papers.yml; a paper may appear in several themes.
+
+- title: "Turning everyday wireless signals into sensors"
+  summary: >-
+    Wireless signals already surround us. I turn commodity LoRa, Wi-Fi, and UWB into sensors:
+    long-range and through-wall sensing with LoRa, direction-aware and in-body sensing with Wi-Fi,
+    and fine-grained sensing on consumer UWB devices.
+  papers:
+    - { id: chang2026wirainbow, signal: Wi-Fi }
+    - { id: chang2026pnpselect, signal: UWB }
+    - { id: chang2022sensor, signal: LoRa }
+    - { id: wang2025wicg, signal: Wi-Fi }
+    - { id: zhang2023embracing, signal: UWB }
+    - { id: zhang2021unlocking, signal: LoRa }
+    - { id: zhang2020exploring, signal: LoRa }
+    - { id: zhang2023quantum }
+
+- title: "Robust sensing in the real world"
+  summary: >-
+    Sensing systems that work in the lab often fail once people move, devices move, or several people
+    share the space. I make sensing robust to body and device motion, multiple people, and new environments.
+  papers:
+    - { id: chang2026dailybeat }
+    - { id: chang2024mmecare }
+    - { id: chang2024msense }
+    - { id: chen2023environment }
+    - { id: zhang2022mobi2sense }
+    - { id: ni2022experience }
+
+- title: "Contactless health monitoring"
+  summary: >-
+    I monitor respiration and cardiac activity without wearables, from multi-target respiration with LoRa
+    and in-body cardiac motion with Wi-Fi to beat-level cardiac sensing with mmWave radar in offices and emergency care.
+  papers:
+    - { id: chang2026dailybeat }
+    - { id: chang2024mmecare }
+    - { id: chang2024msense }
+    - { id: wang2025wicg }
+    - { id: zhang2021unlocking }
+
+- title: "Physical AI"
+  summary: >-
+    I am now combining heterogeneous physical sensors with learning so that machines can perceive people
+    and their surroundings, starting with 3D human pose estimation from thermal images and mmWave radar.
+  papers:
+    - { id: chang2026mmtherm }
+  more: "More papers coming soon."

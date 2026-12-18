@@ -1,0 +1,33 @@
+<section id="research" aria-labelledby="research-themes-">
+  <h2 id="research-themes-">Research themes</h2>
+  <ol class="theme-list">
+  {% for theme in site.data.research_themes %}
+    <li class="theme">
+      <span class="theme-number">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+      <div class="theme-body">
+        <h3 class="theme-title">{{ theme.title | escape }}</h3>
+        <p class="theme-summary">{{ theme.summary | escape }}</p>
+        <ul class="theme-papers">
+        {% for item in theme.papers %}
+          {% for paper in site.data.home_papers %}
+            {% assign citation_id = paper.bibtex | split: ',' | first | split: '{' | last | strip %}
+            {% if citation_id == item.id %}
+              {% assign title = paper.title | remove: '.' %}
+              {% assign name = title | split: ':' | first %}
+              {% assign rest = title | remove_first: name | remove_first: ':' | strip %}
+              <li>
+                <a href="#{{ citation_id | escape }}">{% if rest != '' %}<strong>{{ name }}</strong>: {{ rest }}{% else %}{{ title }}{% endif %}</a>
+                <span class="theme-venue">{{ paper.badge | split: " '" | first | replace: 'Arxiv', 'arXiv' | escape }} {{ paper.year }}</span>
+                {% if item.signal %}<span class="theme-signal">{{ item.signal | escape }}</span>{% endif %}
+                {% if paper.award %}<span class="theme-award">{{ paper.award | escape }}</span>{% endif %}
+              </li>
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+        </ul>
+        {% if theme.more %}<p class="theme-more">{{ theme.more | escape }}</p>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+  </ol>
+</section>
