@@ -19,7 +19,7 @@ redirect_from:
     <div class="identity-text">
       <h1 id="bio-">{{ site.author.name | escape }}</h1>
       <p class="role">PhD in Computer Science</p>
-      <p class="affiliation"><a href="https://www.telecom-sudparis.eu/">Télécom SudParis</a> · <a href="https://www.ip-paris.fr/en">Institut Polytechnique de Paris</a></p>
+      <p class="affiliation"><a href="https://www.telecom-sudparis.eu/">Télécom SudParis</a> · <a href="https://www.ip-paris.fr/en">Institut Polytechnique de Paris</a> (IP Paris)</p>
     </div>
     <ul class="contacts" aria-label="Contact and academic profiles">
       <li><a href="mailto:{{ site.author.bio | escape }}">{{ site.author.bio | escape }}</a></li>
@@ -31,7 +31,7 @@ redirect_from:
   </div>
   <div class="bio">
     <p>My research lies at the intersection of <strong>wireless sensing, mobile computing, and physical AI</strong>. I focus on developing robust and generalizable sensing systems for health monitoring, particularly in dynamic real-world environments. More recently, I have been exploring how foundation models can leverage heterogeneous physical sensors to better perceive, understand, and interact with the physical world.</p>
-    <p>I received my B.S. from <a href="https://english.pku.edu.cn/">Peking University</a> in 2020 and my M.S. from <a href="https://www.ip-paris.fr/en">IP Paris</a> in 2023. In 2026, I completed my PhD in Computer Science at <a href="https://www.telecom-sudparis.eu/">Télécom SudParis</a>, <a href="https://www.ip-paris.fr/en">Institut Polytechnique de Paris</a>, where I was advised by Prof. <a href="https://scholar.google.com.hk/citations?hl=en&amp;user=qn8CqEYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Daqing Zhang</a> (IEEE Fellow) and Prof. <a href="https://badiijouaber.wp.imtbs-tsp.eu/en/biography/">Badii Jouaber</a>.</p>
+    <p>I received my B.S. from <a href="https://english.pku.edu.cn/">Peking University</a> in 2020 and my M.S. from <a href="https://www.ip-paris.fr/en">IP Paris</a> in 2023. In 2026, I completed my PhD in Computer Science at IP Paris, where I was advised by Prof. <a href="https://scholar.google.com.hk/citations?hl=en&amp;user=qn8CqEYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Daqing Zhang</a> (IEEE Fellow) and Prof. <a href="https://badiijouaber.wp.imtbs-tsp.eu/en/biography/">Badii Jouaber</a>.</p>
   </div>
 </section>
 <section id="news" aria-labelledby="news-">
