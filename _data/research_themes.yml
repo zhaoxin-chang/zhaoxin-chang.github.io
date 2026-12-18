@@ -45,3 +45,4 @@
     - { id: zhang2020exploring, signal: LoRa }
     - { id: chang2026pnpselect, signal: UWB }
     - { id: zhang2023embracing, signal: UWB }
+    - { id: zhang2023quantum }
