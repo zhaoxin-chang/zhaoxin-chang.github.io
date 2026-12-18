@@ -1,7 +1,9 @@
 # Research themes shown in the Publications section.
+# Icons are inline SVG paths on a 24x24 grid from Lucide (ISC) and Tabler Icons (MIT; walk).
 # Each paper id is the BibTeX key of an entry in home_papers.yml; a paper may appear in several themes.
 
 - title: "Contactless health monitoring"
+  icon: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>'
   summary: >-
     Monitoring vital signs without contact or wearables, currently mainly with mmWave radar, progressing from respiration to heart rate and further to fine-grained, beat-level cardiac sensing.
   papers:
@@ -12,6 +14,7 @@
     - { id: zhang2021unlocking }
 
 - title: "Physical AI"
+  icon: '<path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>'
   summary: >-
     Combining heterogeneous physical sensors with learning so that machines can perceive people and their surroundings.
   papers:
@@ -19,6 +22,7 @@
   more: "More papers coming soon."
 
 - title: "Robust sensing in the real world"
+  icon: '<circle cx="13" cy="4" r="1"/><path d="M7 21l3 -4"/><path d="M16 21l-2 -4l-3 -3l1 -6"/><path d="M6 12l2 -3l4 -1l3 3l3 1"/>'
   summary: >-
     Making wireless sensing reliable outside the lab, under device motion, body motion, and motion in the environment.
   papers:
@@ -34,6 +38,7 @@
     - { id: zhang2022mobi2sense }
 
 - title: "Turning everyday wireless signals into sensors"
+  icon: '<path d="M4.9 16.1C1 12.2 1 5.8 4.9 1.9"/><path d="M7.8 4.7a6.14 6.14 0 0 0-.8 7.5"/><circle cx="12" cy="9" r="2"/><path d="M16.2 4.8c2 2 2.26 5.11.8 7.47"/><path d="M19.1 1.9a9.96 9.96 0 0 1 0 14.1"/><path d="M9.5 18h5"/><path d="m8 22 4-11 4 11"/>'
   summary: >-
     Sensing with wireless signals that already surround us: Wi-Fi, LoRa, and UWB.
   papers:

@@ -118,7 +118,7 @@ h2::after { content: ""; height: 1px; min-width: 16px; flex: 1; background: var(
 .theme > details > summary::-webkit-details-marker { display: none; }
 .theme > details > summary:hover { text-decoration: none; }
 .theme > details > summary:hover .theme-title { color: var(--link); }
-.theme-number { font: 400 24px/1.1 var(--display); color: var(--link); font-variant-numeric: tabular-nums; }
+.theme-icon { width: 28px; height: 28px; margin-top: 1px; fill: none; stroke: var(--link); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .theme-head { display: block; }
 .theme-title { display: block; font: 600 18px/1.34 var(--serif); color: var(--headline); text-wrap: pretty; }
 .theme-summary { display: block; margin-top: 4px; font-size: 14px; color: var(--text); text-wrap: pretty; }
@@ -186,7 +186,7 @@ footer a { margin-left: auto; }
   .paper-title { font-size: 17px; }
   .paper { display: block; }
   .theme > details > summary { grid-template-columns: 30px minmax(0, 1fr) auto; column-gap: 10px; }
-  .theme-number { font-size: 19px; }
+  .theme-icon { width: 22px; height: 22px; }
   .theme-title { font-size: 16px; }
   .theme-papers { padding-left: 12px; }
   .paper-signal { margin-top: 0; }

@@ -3,7 +3,7 @@
     <li class="theme">
       <details>
         <summary>
-          <span class="theme-number">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+          <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">{{ theme.icon }}</svg>
           <span class="theme-head">
             <span class="theme-title">{{ theme.title | escape }}</span>
             <span class="theme-summary">{{ theme.summary | escape }}</span>
